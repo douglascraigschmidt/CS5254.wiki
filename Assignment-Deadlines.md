@@ -4,5 +4,9 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: 11:59pm on Thursday, January 20th,
 * Revised submission: with assignment 1b final submission
 
+[Assignment 1b](https://github.com/douglascraigschmidt/CS5254/tree/master/assignment1b)
+* Initial submission: 11:59pm on Friday, February 4th,
+* Revised submission: with assignment 1b final submission
+
 
 
