@@ -16,4 +16,7 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: Friday, March 4th at 11:59pm
 * Revised submission: Wednesday, March 16th at 11:59pm
 
+[Assignment 3a](https://github.com/douglascraigschmidt/CS5254/tree/master/assignment3a)
+* Initial submission: Monday, March 21st at 11:59pm
+* Revised submission: With the assignment 3b resubmission
 
