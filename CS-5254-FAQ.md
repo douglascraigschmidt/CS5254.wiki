@@ -108,3 +108,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 18. **When are the final revised submissions due for each programming assignment?**
 
     The date for the revised version of each assignment will be posted after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments.
+
+19. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
+
+    It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments, which are sometimes improved throughout the semester, so it may be necessary to fix new problems identified in your previous submissions.  The goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
