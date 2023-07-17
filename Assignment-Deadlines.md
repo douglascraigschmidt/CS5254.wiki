@@ -19,3 +19,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 3a](https://github.com/douglascraigschmidt/CS5254/tree/master/assignment3a)
 * Initial submission: 11:59pm on Friday, July 14th
 * Revised submission: with assignment 3b final submission
+
+[Assignment 3b](https://github.com/douglascraigschmidt/CS5254/tree/master/assignment3b)
+* Initial submission: 11:59pm on Friday, July 28th
+* Revised submission: TBD
